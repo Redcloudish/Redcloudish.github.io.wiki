@@ -12,7 +12,7 @@ iii. [Social Media](#social-media)
 i. Simply visit [Redcloudish.io](https://Redcloudish.github.io)
 
 ## Usage
-i. Feel free to reach out through Facebook or ig
+i. Feel free to reach out and chat through Facebook or ig
 
 ## Contributing
 i. Looking for producers to collab with.
