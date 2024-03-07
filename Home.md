@@ -18,7 +18,7 @@ i. Feel free to reach out and chat through Facebook or ig
 i. Looking for producers to collab with.
 
 ## Credits
-i. More info at [Redcloudsih GitHub profile](https://github.com/Redcloudish)
+i. More info at [Redcloudish GitHub profile](https://github.com/Redcloudish)
 
 ## License
 i. MIT licensed [here](https://choosealicense.com/licenses/mit/)
