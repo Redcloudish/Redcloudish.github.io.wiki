@@ -1,1 +1,1 @@
-@Redcloudish 2024
+&copy; Redcloudish 2024
