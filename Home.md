@@ -1,23 +1,24 @@
 **<ins>Welcome to the Redclouds!</ins>**
+# My Hosted Site
 
-• My Hosted Site
-    - My online profile for Redcloudish (GitHub @Redcloudish.github.io)
+My online profile for Redcloudish ([GitHub @Redcloudish.github.io](https://github.com/Redcloudish.github.io))
 
-• Table of Contents
-i. Homepage 
-ii. Projects
-iii. Social media
+## Table of Contents
+i. [Homepage](#homepage)  
+ii. [Projects](#projects)  
+iii. [Social Media](#social-media)
 
-• Installation
-i. simply visit dakuma.github.io
-• Usage
-i. feel free to reach out through X
+## Installation
+i. Simply visit [dakuma.github.io](https://dakuma.github.io)
 
-• Contributing
-i. looking for producers to collab with.
+## Usage
+i. Feel free to reach out through X
 
-• Credits
-i. More info at dakuma github profile
+## Contributing
+i. Looking for producers to collab with.
 
-• License
-i. MIT licensed here
+## Credits
+i. More info at [dakuma GitHub profile](https://github.com/dakuma)
+
+## License
+i. MIT licensed [here](https://choosealicense.com/licenses/mit/)
