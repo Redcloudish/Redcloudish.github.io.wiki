@@ -21,7 +21,7 @@ i. Looking for producers to collab with.
 i. More info at [Redcloudish GitHub profile](https://github.com/Redcloudish)
 
 ## About me
-i. up and coming, learning.   long road ahead but constantly getting better 
+i. Up and coming, learning.   long road ahead but constantly getting better 
 
 into retro gaming and all applications there of.   new to this world  and hope to be one of the best!!
 
