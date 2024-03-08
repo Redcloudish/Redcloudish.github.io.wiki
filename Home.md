@@ -20,5 +20,10 @@ i. Looking for producers to collab with.
 ## Credits
 i. More info at [Redcloudish GitHub profile](https://github.com/Redcloudish)
 
+## About me
+i. up and coming, learning.   long road ahead but constantly getting better 
+
+into retro gaming and all applications there of.   new to this world  and hope to be one of the best!!
+
 ## License
 i. MIT licensed [here](https://choosealicense.com/licenses/mit/)
