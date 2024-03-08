@@ -5,8 +5,7 @@ My online profile for Redcloudish ([GitHub @Redcloudish.github.io](https://githu
 
 ## Table of Contents
 i. [Homepage](#homepage)  
-ii. [Projects](#projects)  
-iii. [Social Media](#social-media)
+
 
 ## Installation
 i. Simply visit [Redcloudish.io](https://Redcloudish.github.io)
